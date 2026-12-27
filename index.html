@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Escuela de Mar Buceo y Apnea</title>
+<meta name="claude:search" content="Sitio web de una escuela de buceo y apnea en la Patagonia: página de inicio con quiénes somos, consejos antes de venir, preguntas frecuentes y sitios de buceo; catálogo de cursos con ficha de cada curso; recursos y guías para buzos; calculadoras de aire, presión y lastre; y contacto con formulario. Formato clásico de sitio institucional con banner, barra de menú, migas de pan y pie de página con columnas.">
+<meta name="description" content="Escuela de Mar Buceo y Apnea, Patagonia. Cursos de buceo y apnea, bautismos y salidas guiadas.">
+<link rel="icon" href="img/logo.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<!-- Íconos de línea reutilizables (se usan con <svg><use href="#i-nombre"></use></svg>) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.3H7.4V14h2.8v8h3.3z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6-5.3-6-10a6 6 0 0 1 12 0c0 4.7-6 10-6 10z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="11" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3.5 6.5 8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <!-- íconos de cursos y recursos -->
+    <symbol id="i-mask" viewBox="0 0 48 48"><path d="M6 18a4 4 0 0 1 4-4h28a4 4 0 0 1 4 4v8a5 5 0 0 1-5 5h-6l-4-3h-6l-4 3h-6a5 5 0 0 1-5-5z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M12 19h8M38 14V8a3 3 0 0 0-6 0v6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-bubbles" viewBox="0 0 48 48"><circle cx="18" cy="30" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="33" cy="16" r="6" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="34" cy="34" r="3.5" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+    <symbol id="i-depth" viewBox="0 0 48 48"><path d="M14 6v36M14 10h8M14 18h12M14 26h8M14 34h12M14 42h8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M30 14c4 2 6 5 6 10s-2 8-6 10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 48 48"><path d="M4 20c5-6 10-6 15 0s10 6 15 0 7-4 10-2M4 32c5-6 10-6 15 0s10 6 15 0 7-4 10-2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-lifebuoy" viewBox="0 0 48 48"><circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="24" cy="24" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M24 7v10M24 31v10M7 24h10M31 24h10" stroke="currentColor" stroke-width="2.2"/></symbol>
+    <symbol id="i-tank" viewBox="0 0 48 48"><rect x="16" y="12" width="16" height="30" rx="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M24 12V6M20 6h8M30 9h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 48 48"><path d="M10 6v36" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M10 8h28v18H10z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M10 8l28 18" stroke="currentColor" stroke-width="2.2"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 48 48"><circle cx="24" cy="26" r="17" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M24 26l9-9M12 26h3M33 26h3M24 12v3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 48 48"><circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M31 17l-4 10-10 4 4-10z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 48 48"><path d="M16 26V12a3 3 0 0 1 6 0v10M22 20V9a3 3 0 0 1 6 0v11M28 21v-9a3 3 0 0 1 6 0v12M34 24v-5a3 3 0 0 1 6 0v10c0 8-5 14-13 14-6 0-9-3-12-8l-5-8a3 3 0 0 1 5-3l3 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15 24l6 6 12-13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-ear" viewBox="0 0 48 48"><path d="M14 20a10 10 0 0 1 20 0c0 6-6 7-6 13a6 6 0 0 1-12 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M20 20a4 4 0 0 1 8 0c0 3-4 3-4 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 48 48"><rect x="6" y="16" width="36" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M17 16v-4a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v4M6 26h36" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+    <symbol id="i-ruler" viewBox="0 0 48 48"><rect x="6" y="18" width="36" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 18v5M18 18v8M24 18v5M30 18v8M36 18v5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 48 48"><circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M20 16l12 8-12 8z" fill="currentColor"/></symbol>
+    <symbol id="i-book" viewBox="0 0 48 48"><path d="M24 12c-4-3-10-3-16-2v26c6-1 12-1 16 2 4-3 10-3 16-2V10c-6-1-12-1-16 2zM24 12v26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- ===== CABECERA: banner con logo + barra de menú ===== -->
+<header class="top">
+  <div class="banner" id="banner">
+    <div class="wrap banner-in">
+      <div class="social">
+        <a id="soc-fb" href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+        <a id="soc-ig" href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+      </div>
+      <a class="logo" href="#inicio" data-go="inicio"><img src="img/logo.jpg" alt="Escuela de Mar Buceo y Apnea"></a>
+      <form class="search" id="buscador" role="search">
+        <input type="search" id="q-global" placeholder="Buscar" aria-label="Buscar en el sitio">
+        <button type="submit" aria-label="Buscar"><svg><use href="#i-search"/></svg></button>
+      </form>
+    </div>
+  </div>
+  <nav class="menu">
+    <div class="wrap menu-in">
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <ul class="links" id="links">
+        <li><a href="#inicio" data-go="inicio" class="on">Inicio</a></li>
+        <li><a href="#cursos" data-go="cursos">Escuela</a></li>
+        <li><a href="#recursos" data-go="recursos">Recursos</a></li>
+        <li><a href="#calcular" data-go="calcular">Calculadoras</a></li>
+        <li><a href="#contacto" data-go="contacto">Contacto</a></li>
+      </ul>
+      <a class="menu-wa" id="menu-wa" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== MIGAS DE PAN ===== -->
+<div class="crumbs"><div class="wrap"><a href="#inicio" data-go="inicio">Inicio</a><span>/</span><b id="crumb">Quiénes somos</b></div></div>
+
+<main class="wrap content">
+
+  <!-- ===== INICIO / QUIÉNES SOMOS ===== -->
+  <section class="view on" id="v-inicio">
+    <div class="article">
+      <figure class="art-img" id="art-img"></figure>
+      <div class="art-body">
+        <h1 class="rule-title"><span>Quiénes somos</span></h1>
+        <p class="kicker" id="kicker"></p>
+        <div class="prose" id="qs-texto"></div>
+        <div class="art-btns">
+          <a class="btn" href="#cursos" data-go="cursos">Ver los cursos</a>
+          <a class="btn outline" id="hero-wa" href="#" target="_blank" rel="noopener">Escribirnos por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="two-col" id="bloque-practico">
+      <div class="box" id="antes"></div>
+      <div class="box" id="horario-box"></div>
+    </div>
+
+    <div id="sec-equipo">
+      <h2 class="rule-title"><span>Quiénes enseñamos</span></h2>
+      <div class="equipo" id="g-equipo"></div>
+    </div>
+
+    <h2 class="rule-title"><span>Dónde buceamos</span></h2>
+    <div class="sitios" id="sitios"></div>
+
+    <h2 class="rule-title"><span>Cursos</span></h2>
+    <div class="pgrid" id="g-destacados"></div>
+    <p class="center-link"><a href="#cursos" data-go="cursos">Ver todos los cursos</a></p>
+
+    <div id="sec-faq">
+      <h2 class="rule-title"><span>Preguntas frecuentes</span></h2>
+      <div class="faq" id="faq"></div>
+    </div>
+  </section>
+
+  <!-- ===== ESCUELA / CURSOS ===== -->
+  <section class="view" id="v-cursos">
+    <h1 class="rule-title"><span>Escuela</span></h1>
+    <p class="intro">Cursos de buceo y apnea, desde el primer bautismo hasta el nivel profesional. Cada ficha indica duración, inmersiones, requisitos y qué incluye. Los valores se consultan por WhatsApp porque cambian según la temporada.</p>
+    <div class="filters" id="cur-niveles"></div>
+    <div class="count-line" id="cur-count"></div>
+    <div class="pgrid" id="g-cursos"></div>
+  </section>
+
+  <!-- ===== RECURSOS ===== -->
+  <section class="view" id="v-recursos">
+    <h1 class="rule-title"><span>Recursos</span></h1>
+    <p class="intro">Material corto para repasar antes de un curso o antes de volver a bucear después de un tiempo. Es el mismo que usamos en las charlas.</p>
+    <div class="filters" id="rec-seg"></div>
+    <div class="searchbar"><input type="search" id="q-rec" placeholder="Buscar un tema" aria-label="Buscar recurso"></div>
+    <div class="count-line" id="rec-count"></div>
+    <div class="pgrid" id="g-recursos"></div>
+  </section>
+
+  <!-- ===== CALCULADORAS ===== -->
+  <section class="view" id="v-calcular">
+    <h1 class="rule-title"><span>Calculadoras</span></h1>
+    <p class="intro">Tres cuentas que hacemos seguido en la escuela. Son una referencia para planificar; el plan de cada inmersión lo confirma el instructor o el guía.</p>
+    <div class="filters" id="calc-seg">
+      <button class="on" data-calc="aire">Aire y autonomía</button>
+      <button data-calc="presion">Presión y profundidad</button>
+      <button data-calc="lastre">Lastre</button>
+    </div>
+    <div id="calc-aire"></div>
+    <div id="calc-presion" style="display:none"></div>
+    <div id="calc-lastre" style="display:none"></div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="view" id="v-contacto">
+    <h1 class="rule-title"><span>Contacto</span></h1>
+    <p class="intro">Lo más rápido es WhatsApp. Si prefieres correo, también respondemos, aunque puede tardar un día más.</p>
+    <div class="contacto">
+      <div class="info-card" id="ct-datos"></div>
+      <form class="form-card" id="ct-form">
+        <div class="crow"><label for="f-nombre">Nombre</label><input id="f-nombre" type="text" placeholder="Tu nombre"></div>
+        <div class="crow"><label for="f-interes">Me interesa</label><select id="f-interes"></select></div>
+        <div class="crow"><label for="f-msg">Mensaje</label><textarea id="f-msg" rows="4" placeholder="Cuéntanos si has buceado antes y qué fechas te acomodan"></textarea></div>
+        <div class="form-btns">
+          <a class="btn" id="f-wa" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+          <a class="btn outline" id="f-mail" href="#">Enviar por correo</a>
+        </div>
+        <p class="chint">Al pulsar se abre WhatsApp o tu correo con el mensaje ya escrito. Esta página no guarda datos.</p>
+      </form>
+    </div>
+    <div class="mapa" id="mapa"></div>
+  </section>
+
+  <!-- ===== RESULTADOS DE BÚSQUEDA ===== -->
+  <section class="view" id="v-buscar">
+    <h1 class="rule-title"><span>Resultados</span></h1>
+    <p class="intro" id="bus-intro"></p>
+    <div class="pgrid" id="g-buscar"></div>
+  </section>
+</main>
+
+<!-- ===== PIE DE PÁGINA ===== -->
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="img/logo.jpg" alt="">
+      <div class="social">
+        <a id="foot-fb" href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+        <a id="foot-ig" href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+      </div>
+    </div>
+    <div class="foot-col">
+      <h4>Información</h4>
+      <a href="#inicio" data-go="inicio">Quiénes somos</a>
+      <a href="#cursos" data-go="cursos">Cursos</a>
+      <a href="#recursos" data-go="recursos">Recursos</a>
+      <a href="#calcular" data-go="calcular">Calculadoras</a>
+      <a href="#contacto" data-go="contacto">Contacto</a>
+    </div>
+    <div class="foot-col" id="foot-contacto">
+      <h4>Contacto</h4>
+    </div>
+    <div class="foot-col foot-reserva">
+      <h4>Reservas</h4>
+      <p>Escríbenos por WhatsApp con la fecha que te acomoda y te respondemos con cupos, valores y qué traer.</p>
+      <a class="btn" id="foot-wa" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    </div>
+  </div>
+  <div class="copy" id="copy"></div>
+</footer>
+
+<!-- ===== BOTONES FLOTANTES ===== -->
+<div class="float">
+  <a id="float-wa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp" class="wa"><svg><use href="#i-wa"/></svg></a>
+  <button id="to-top" class="up" aria-label="Volver arriba">︽</button>
+</div>
+
+<!-- ===== PANELES Y MODALES ===== -->
+<div class="modal" id="csheet"><div class="backdrop" data-close></div><div class="sheet"><div class="shead"><button class="x" data-close aria-label="Cerrar">✕</button><b id="cs-name">Curso</b></div><div class="sbody" id="cs-body"></div></div></div>
+<div class="modal" id="rsheet"><div class="backdrop" data-close></div><div class="sheet"><div class="shead"><button class="x" data-close aria-label="Cerrar">✕</button><b id="rs-name">Recurso</b></div><div class="sbody" id="rs-body"></div></div></div>
+<div class="modal" id="vmodal"><div class="backdrop" data-close></div><div class="vwrap">
+  <div class="vbar"><h3 id="vm-title">Video</h3><button class="x" data-close aria-label="Cerrar">✕</button></div>
+  <div class="frame"><iframe id="vm-frame" allow="autoplay; encrypted-media" allowfullscreen title="Video"></iframe></div>
+</div></div>
+
+<script src="js/datos.js"></script>
+<script src="js/app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
